@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<link rel="stylesheet" href="./css/style.css" />
+		<link rel="shortcut icon" href="./image/favicon.ico" type="image/x-icon" />
+		<title>Моё портфолио</title>
+	</head>
+	<body>
+		<header>
+			<div class="container">
+				<nav>
+					<div class="logo">Моё портфолио</div>
+					<button class="menu-toggle" id="menuToggle">☰</button>
+					<ul class="nav-links" id="navLinks">
+						<li><a href="#home">Главная</a></li>
+						<li><a href="#about">О себе</a></li>
+						<li><a href="#skills">Навыки</a></li>
+						<li><a href="#projects">Проекты</a></li>
+						<li><a href="#contact">Контакты</a></li>
+					</ul>
+				</nav>
+			</div>
+		</header>
+
+		<main>
+			<section id="home" class="hero">
+				<div class="container">
+					<h1>Привет, я Егор</h1>
+					<p>Веб-разработчик</p>
+					<a href="#projects" class="btn">Посмотреть проекты</a>
+				</div>
+			</section>
+
+			<section id="about">
+				<div class="container">
+					<h2>Обо мне</h2>
+					<div class="about-content">
+						<div class="about-text">
+							<p>
+								Я фронтенд-разработчик с опытом создания современных сайтов.
+								Люблю чистый код и удобные интерфейсы. Постоянно учусь новому и
+								применяю знания на практике.
+							</p>
+							<p>
+								Работал над несколькими коммерческими проектами, включая
+								интернет-магазины и корпоративные сайты. Открыт для
+								сотрудничества и интересных задач.
+							</p>
+						</div>
+						<div class="about-stats">
+							<div class="stat-number">3+</div>
+							<div>года опыта</div>
+							<div class="stat-number">15+</div>
+							<div>проектов</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="skills">
+				<div class="container">
+					<h2>Мои навыки</h2>
+					<div class="skills-grid">
+						<div class="skill-card">HTML5 & CSS3</div>
+						<div class="skill-card">JavaScript (ES6+)</div>
+						<div class="skill-card">React</div>
+						<div class="skill-card">Vue.js</div>
+						<div class="skill-card">Git & GitHub</div>
+						<div class="skill-card">Адаптивная верстка</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="projects">
+				<div class="container">
+					<h2>Мои проекты</h2>
+					<div class="projects-grid">
+						<div class="project-card">
+							<div class="project-img">📱</div>
+							<div class="project-info">
+								<h3>Мобильное приложение</h3>
+								<p>
+									Прототип приложения для управления задачами. React Native,
+									Redux.
+								</p>
+								<div class="project-tech">
+									<span>React Native</span>
+									<span>Redux</span>
+								</div>
+							</div>
+						</div>
+						<div class="project-card">
+							<div class="project-img">🛒</div>
+							<div class="project-info">
+								<h3>Интернет-магазин</h3>
+								<p>
+									Каталог товаров, корзина, адаптивный дизайн. Vue.js, Vuex.
+								</p>
+								<div class="project-tech">
+									<span>Vue.js</span>
+									<span>Vuex</span>
+								</div>
+							</div>
+						</div>
+						<div class="project-card">
+							<div class="project-img">📊</div>
+							<div class="project-info">
+								<h3>Панель аналитики</h3>
+								<p>Дашборд с графиками и фильтрами. React, Chart.js.</p>
+								<div class="project-tech">
+									<span>React</span>
+									<span>Chart.js</span>
+								</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<section id="contact">
+				<div class="container">
+					<h2>Свяжитесь со мной</h2>
+					<div class="contact-wrapper">
+						<div class="contact-info">
+							<div class="contact-item">
+								<div class="contact-icon">📧</div>
+								<div>egor@example.com</div>
+							</div>
+							<div class="contact-item">
+								<div class="contact-icon">📞</div>
+								<div>+7 (999) 123-45-67</div>
+							</div>
+							<div class="contact-item">
+								<div class="contact-icon">💬</div>
+								<div>@egor_dev</div>
+							</div>
+						</div>
+						<div class="contact-form">
+							<form id="contactForm">
+								<input type="text" id="name" placeholder="Ваше имя" required />
+								<input type="email" id="email" placeholder="Email" required />
+								<textarea
+									id="message"
+									rows="4"
+									placeholder="Сообщение"
+									required
+								></textarea>
+								<button type="submit">Отправить</button>
+							</form>
+						</div>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer>
+			<div class="container">
+				<p>© 2025 Егор. Все права защищены.</p>
+			</div>
+		</footer>
+		<script src="./script/main.js"></script>
+	</body>
+</html>
